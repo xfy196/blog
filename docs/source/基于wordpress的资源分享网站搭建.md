@@ -18,7 +18,7 @@ categories:
 1. 一个属于自己的域名
 2. 一个vps(服务器)
 
-[性价比服务器](https://www.rainyun.com/Mjk3ODIz_)
+[性价比服务器](https://www.rainyun.com/xfy196_)
 
 #### 第一步 购买域名
 

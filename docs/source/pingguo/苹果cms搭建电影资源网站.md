@@ -19,7 +19,7 @@ categories:
 
 # 第一步配置网站+配置宝塔
 ## 准备工作
-- 一台服务器 ([推荐雨云](https://www.rainyun.com/Mjk3ODIz_))
+- 一台服务器 ([推荐雨云](https://www.rainyun.com/xfy196_))
 - 域名
 - 源码
 

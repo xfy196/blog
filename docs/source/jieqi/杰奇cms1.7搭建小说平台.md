@@ -14,7 +14,7 @@ categories:
 
 # 搭建
 
-1. 我们需要一台服务器 这里我推荐[雨云](https://www.rainyun.com/Mjk3ODIz_)服务器，便宜免备案，支持多种服务器。有了服务器后，我们通过宝塔面进入服务器后台 ![](https://static2.xxytime.top/2026/11/03/250d70db-2f1d-4de6-81a2-b5313ed023e9.png)
+1. 我们需要一台服务器 这里我推荐[雨云](https://www.rainyun.com/xfy196_)服务器，便宜免备案，支持多种服务器。有了服务器后，我们通过宝塔面进入服务器后台 ![](https://static2.xxytime.top/2026/11/03/250d70db-2f1d-4de6-81a2-b5313ed023e9.png)
    点击进去软件商店我们安装 php5.2+， mysql5.5+，nginx1.1+.安装完成后我们进入网站分类中
    ![](https://static2.xxytime.top/2026/11/03/a6c852b7-f720-44dc-bb0a-6ac77dbcd71e.png)
 

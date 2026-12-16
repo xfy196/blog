@@ -16,7 +16,7 @@ const blogTheme = getThemeConfig({
   RSS,
   footer: [
     {
-      message: '<span style="display: flex;justify-content: center;align-items: center;"><a href="https://www.rainyun.com/Mjk3ODIz_">雨云低价服务器</a></span>',
+      message: '<span style="display: flex;justify-content: center;align-items: center;"><a href="https://www.rainyun.com/xfy196_">雨云低价服务器</a></span>',
     },
     {
       copyright: `2020-${new Date().getFullYear()} 小小荧`,

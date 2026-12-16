@@ -232,6 +232,11 @@ export default defineConfig({
           }
         ],
       },
+      {
+        text: "推广福利",
+        link: "/promo/推广福利",
+        activeMatch: "^/promo",
+      },
     ],
     socialLinks: [{ icon: "github", link: "https://github.com/xfy196/blog" }],
   },
