@@ -50,7 +50,7 @@ export default defineConfig({
       options: {
         appId: "THG0C3VSCX",
         apiKey: "2ccc0952303b9a65c5a3f07efce1211d",
-        indexName: "blog_xxytime_top_bor8y4mwvg_pages",
+        indexName: "blog_xxytime_top_thg0c3vscx_pages",
         placeholder: "请输入关键词",
         locales: {
           zh: {
