@@ -48,8 +48,8 @@ export default defineConfig({
     search: {
       provider: "algolia",
       options: {
-        appId: "BOR8Y4MWVG",
-        apiKey: "ad99260af1752d86465c218bfcb45f0f",
+        appId: "THG0C3VSCX",
+        apiKey: "2ccc0952303b9a65c5a3f07efce1211d",
         indexName: "blog_xxytime_top_bor8y4mwvg_pages",
         placeholder: "请输入关键词",
         locales: {
