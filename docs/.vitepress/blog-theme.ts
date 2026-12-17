@@ -78,7 +78,7 @@ const blogTheme = getThemeConfig({
     //   url: 'https://www.zhangchengwei.work'
     // }
   ],
-  search: false,
+  // search: false,
   recommend: {
     showSelf: true,
     nextText: "下一页",
